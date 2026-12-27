@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d5c54a06-cc97-4792-840b-5322f2a9efc9" />、
 # MyFlipClock
 
 一个绿色便携的 Windows 桌面翻页时钟：单文件 exe，无第三方依赖，兼容注册系统屏保
