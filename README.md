@@ -43,6 +43,8 @@
 **锁屏时默认空格键退出**
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de80d3a1-c9ee-4fd7-928b-e399825e5dd2" />
 
+<img width="693" height="970" alt="image" src="https://github.com/user-attachments/assets/aa87a1db-7353-43c0-8113-26e63fb6b627" />
+
 
 <p align="center">
   <img width="760" alt="主界面与调色板" src="https://github.com/user-attachments/assets/6891687a-227b-47a8-8c7f-1a3cf23afeb5" />
@@ -56,11 +58,11 @@
   <tr>
     <td align="center" width="50%">
       <img width="360" alt="桌面悬浮效果" src="https://github.com/user-attachments/assets/03d4bcaf-a0f8-4b6d-ab98-24c17740d211" /><br/>
-      <sub>桌面悬浮与背景效果</sub>
+      <sub>拖动调整位置展示</sub>
     </td>
     <td align="center" width="50%">
       <img width="360" alt="设置面板" src="https://github.com/user-attachments/assets/e6b6f9ef-1864-4384-aded-02c47bbedd4a" /><br/>
-      <sub>参数与样式设置</sub>
+      <sub>托盘图标右键展开快捷设置</sub>
     </td>
   </tr>
 </table>
