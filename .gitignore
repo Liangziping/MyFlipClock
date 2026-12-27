@@ -1,0 +1,15 @@
+# 本地配置 / 日志
+FlipClock.ini
+*.log
+screensaver-backup.txt
+
+# 构建产物
+FlipClock.exe
+FlipClock.scr
+FlipClock_debug.exe
+dist/
+installer/.build/
+
+# 自检与临时文件
+selftest/
+.tmp/
