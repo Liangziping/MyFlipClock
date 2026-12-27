@@ -20,7 +20,6 @@
 - 多主题配色与自定义收藏色
 - 桌面悬浮、置顶与半透明背景
 - 支持作为 Windows 屏保（`.scr`）,目前效果不佳
-- 配置自动备份与静默安装
 
 ## 快速开始
 
@@ -41,6 +40,9 @@
 | `selftest\` | `--selftest` 生成的预览图与检查报告 |
 
 ## Functions
+**锁屏时默认空格键退出**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de80d3a1-c9ee-4fd7-928b-e399825e5dd2" />
+
 
 <p align="center">
   <img width="760" alt="主界面与调色板" src="https://github.com/user-attachments/assets/6891687a-227b-47a8-8c7f-1a3cf23afeb5" />
