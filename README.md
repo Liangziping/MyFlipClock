@@ -13,7 +13,7 @@
 | `build.cmd` / `build.ps1` | 构建脚本 |
 | `selftest\` | `--selftest` 生成的预览图与检查报告 |
 
-## 安装版：数据位置 / 升级 / 静默安装
+## 数据位置 / 升级 / 静默安装
 
 - 发布版的数据都在 `%LOCALAPPDATA%\FlipClock\`：
   - `FlipClock.ini`：设置与收藏色；
